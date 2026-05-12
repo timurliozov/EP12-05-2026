@@ -71,3 +71,16 @@ function mergeObjects(obj1, obj2)
 }
 
 console.log(mergeObjects({ a: 1, b: 2 }, { b: 3, c: 4 }));
+
+//Task 7
+function addListItem()
+{
+    const list = document.getElementById("myList");
+    const newItem = document.createElement("li");
+    newItem.textContent = "New Item";
+    list.appendChild(newItem);
+}
+
+document
+    .getElementById("addButton")
+    .addEventListener("click", addListItem);
