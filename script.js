@@ -28,3 +28,11 @@ function isPrime(n)
 console.log(isPrime(7));
 console.log(isPrime(10));
 console.log(isPrime(2));
+
+//Task 3
+function doubleArray(arr)
+{
+    return arr.map(num => num * 2);
+}
+
+console.log(doubleArray([1, 2, 3]));
