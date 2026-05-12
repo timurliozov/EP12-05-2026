@@ -63,3 +63,11 @@ function getObjectKeys(obj)
 
 console.log(getObjectKeys({ name: 'Alice', age: 25 }));
 console.log(getObjectKeys({ a: 1, b: 2, c: 3 }));
+
+//Task 6
+function mergeObjects(obj1, obj2)
+{
+    return { ...obj1, ...obj2 };
+}
+
+console.log(mergeObjects({ a: 1, b: 2 }, { b: 3, c: 4 }));
