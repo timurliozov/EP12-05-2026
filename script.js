@@ -36,3 +36,21 @@ function doubleArray(arr)
 }
 
 console.log(doubleArray([1, 2, 3]));
+
+//Task 4
+function countOccurrences(arr, value)
+{
+    let count = 0;
+    for (let item of arr)
+    {
+        if (item === value)
+        {
+            count++;
+        }
+
+    }
+    return count;
+}
+
+console.log(countOccurrences([1, 2, 2, 3, 2, 4], 2));
+console.log(countOccurrences(['a', 'b', 'a', 'c'], 'a'));
