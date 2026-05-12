@@ -54,3 +54,12 @@ function countOccurrences(arr, value)
 
 console.log(countOccurrences([1, 2, 2, 3, 2, 4], 2));
 console.log(countOccurrences(['a', 'b', 'a', 'c'], 'a'));
+
+//Task 5
+function getObjectKeys(obj)
+{
+    return Object.keys(obj);
+}
+
+console.log(getObjectKeys({ name: 'Alice', age: 25 }));
+console.log(getObjectKeys({ a: 1, b: 2, c: 3 }));
